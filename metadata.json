@@ -1,0 +1,6 @@
+{
+  "name": "Chroma Gallery",
+  "description": "A futuristic multi-image color picker and palette manager. Upload multiple images, pick colors directly from them, and manage your custom palettes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

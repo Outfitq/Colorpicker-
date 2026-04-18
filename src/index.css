@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Syne:wght@400;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Syne", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "DM Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-border: var(--border);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-accent: #7b6cff;
+  --color-accent2: #ff6cb0;
+}
+
+@layer base {
+  :root {
+    --bg: #0a0a0f;
+    --surface: #13131a;
+    --border: #2a2a38;
+    --text: #e8e8f0;
+    --muted: #6b6b88;
+  }
+
+  :root.light {
+    --bg: #ffffff;
+    --surface: #f8f8fa;
+    --border: #e2e2e8;
+    --text: #0a0a0f;
+    --muted: #64748b;
+  }
+
+  body {
+    @apply bg-bg text-text font-sans min-h-screen transition-colors duration-300;
+  }
+  
+  .dark-gradient {
+     background: radial-gradient(circle at 50% 0%, rgba(123, 108, 255, 0.08) 0%, transparent 70%), var(--bg);
+  }
+}
